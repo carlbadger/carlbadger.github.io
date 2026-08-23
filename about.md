@@ -4,42 +4,48 @@ title: About
 permalink: /about/
 ---
 
-I design and standardise cloud-first IT platforms for venture-backed
-biotechnology startups — Entra ID or Okta as the identity provider, Intune and
-Jamf for device management, AWS underneath, and a compliance horizon that
-arrives faster than anyone plans for.
+My name's Carl. I'm an IT architect and security engineer in Boston,
+Massachusetts. I work closely with venture-backed biotech companies during
+stages where the science has to come first. Time to focus on security and
+technology becomes limited, and as a result, environments are built fast and
+cheap.
 
-Most writing about Microsoft security assumes a five thousand seat estate and a
-remediation project. The case I actually work is the opposite one: forty people,
-greenfield tenant, entering regulated studies in eighteen months. What do you
-build on day one so you never have to retrofit? That's a design problem, not an
-audit problem, and it generalises well beyond life science.
+My goal here is not to write articles attempting to convince leaders to shift
+their focus away from the science. My intention is to provide guidance and
+resources to those of us trying to find the balance between novel science and
+enterprise security.
+
+Most Microsoft writing isn't aimed at that. It almost always assumes a large
+estate and teams that can handle large remediations. Early-stage biotech is
+harder, and bad decisions don't hurt for two years.
+
+Working with Entra ID, Conditional Access, and how device compliance feeds into
+access decisions, I'll do my best to provide guidance for anyone thinking of
+properly securing their science.
+
+
 
 ## What's here
 
-Decision records and design reviews, not click-through walkthroughs. Options
-considered, what was chosen, and what the choice cost — the cost is the part
-that makes it useful. Roughly seven posts in ten are written for anyone running
-Entra ID and endpoint management; the rest are specific to regulated research.
+Decision records and design reviews, and a few step-by-step walkthroughs.
+Options considered, what was chosen, and what it cost. Most of it applies to
+anyone running Entra ID and endpoint management. Some is specific to regulated
+research.
 
-## On client confidentiality
+## Client work
 
-No client, portfolio company, or engagement is named or made identifiable here,
-ever. Where an article needs a concrete environment to reason about, it uses a
-fixed composite:
+I don't name clients or the companies I've worked with. When I need a concrete
+example I use the same made-up company every time:
 
-> **Northline Therapeutics** — 42 people, Series B, Entra-primary with no
-> on-premises AD, a 70/30 Windows/macOS fleet, two CRO partners and one
-> academic collaborator needing external access, four instrument-attached lab
-> workstations that cannot be enrolled, pre-GxP but entering IND-enabling
-> studies within eighteen months.
+> Vandelay Therapeutics. 42 people, Series B, Entra with no on-prem AD, 70/30
+> Windows/Mac, two CRO partners and an academic collaborator who need access,
+> four lab workstations bolted to instruments that can't be enrolled in
+> anything, entering IND-enabling studies in eighteen months.
 
-Northline is fictional. The failure modes are not. Keeping one canonical
-environment across articles means configuration decisions stay comparable
-instead of branching into a different hypothetical every time.
+Vandelay isn't real to anyone except George Costanza.
 
-## Corrections
+## If I get something wrong
 
-Microsoft product behaviour changes often and I would rather be corrected than
-cited wrongly. Substantive revisions get a visible updated date rather than a
-silent edit.
+Please reach out. Microsoft changes behavior constantly and I would rather fix
+a post than leave it wrong. If I change something substantive I'll note it on
+the post rather than editing quietly.

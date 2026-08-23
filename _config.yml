@@ -2,10 +2,7 @@
 title: Carl Badger
 tagline: Identity and device trust for small, fast-growing, eventually-regulated companies.
 description: >-
-  Design reviews and decision records on Entra ID, Conditional Access and
-  endpoint trust — written from greenfield builds at venture-backed biotech,
-  applicable anywhere.
-
+  Entra ID, Conditional Access, and endpoint security: Designs and decisions for early-stage biotech.
 # Your domain. Must match the CNAME file.
 url: "https://carlbadger.com"
 baseurl: ""

@@ -2,5 +2,5 @@
 layout: home
 ---
 
-Identity and device trust for small, fast-growing, eventually-regulated
+Securing the science for small, fast-growing, eventually-regulated
 companies.
