@@ -1,0 +1,7 @@
+_site/
+.jekyll-cache/
+.jekyll-metadata
+
+# Obsidian's local state, if you open this folder as a vault.
+.obsidian/
+.trash/

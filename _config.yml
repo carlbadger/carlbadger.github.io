@@ -1,0 +1,35 @@
+# Site identity
+title: Carl Badger
+tagline: Identity and device trust for small, fast-growing, eventually-regulated companies.
+description: >-
+  Design reviews and decision records on Entra ID, Conditional Access and
+  endpoint trust — written from greenfield builds at venture-backed biotech,
+  applicable anywhere.
+
+# Your domain. Must match the CNAME file.
+url: "https://carlbadger.com"
+baseurl: ""
+
+theme: minima
+
+# All three are supported natively by GitHub Pages.
+#   jekyll-feed     -> /feed.xml
+#   jekyll-sitemap  -> /sitemap.xml
+#   jekyll-seo-tag  -> meta and canonical tags
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Article URLs: /articles/conditional-access-p1-or-p2/
+# No dates in the URL — technical writing gets revised, and a date-stamped
+# URL reads stale. Also means you can fix a typo in a title without
+# breaking a link you've already recorded.
+permalink: /articles/:title/
+
+# Links in the site header.
+header_pages:
+  - about.md
+
+exclude:
+  - README.md
